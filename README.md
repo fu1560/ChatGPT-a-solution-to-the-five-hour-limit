@@ -17,6 +17,18 @@
 
 不确定路径时，先打开相应软件，在任务管理器里右键对应进程，选择“打开文件所在的位置”。
 
+## 路径举例:
+| 应用 | 本机实际路径 | 在 `Desktop.cs` 中查找 |
+|---|---|---|
+| FlClash | `F:\QQ\flclash\FlClash.exe` | 第 128 行的 `const string Fl` |
+| CC Switch | `E:\AI Visual Studio Code ccswitch main\cc-switch.exe` | 第 129 行的 `const string Switch` |
+
+这两个路径同时用于启动应用和核对进程。用新电脑上实际的 EXE 完整路径替换引号内的内容，保留 `@`、双引号和行尾分号。例如，两个应用都装在 D 盘时可以写成下面这样。
+
+```csharp
+internal const string Fl=@"D:\Apps\FlClash\FlClash.exe";
+internal const string Switch=@"D:\Apps\CC Switch\cc-switch.exe";
+
 ### ChatGPT 与 Codex
 
 此版本需要支持本地 Codex 会话的 ChatGPT 桌面版。请先在本机正常登录并创建本地会话，再在主窗口点击“刷新”。网页快捷方式和仅云端会话无法替代该功能。
