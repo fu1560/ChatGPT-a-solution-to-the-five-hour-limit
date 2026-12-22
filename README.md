@@ -1,4 +1,4 @@
-使用之前、必须先配置自己的FlClash、CC Switch、向日葵、ChatGPT的绝对路径！
+使用之前、必须先配置完成FlClash、CC Switch、向日葵、ChatGPT的绝对路径和正常运行环境！
 # 定时唤醒 Automatic · 分享版
 
 在 Windows x64 电脑上解压后双击 **Automatic.exe**。程序按分钟设置一次睡眠和唤醒计划，保留当前桌面。电脑需要安装 .NET Framework 4.8、支持睡眠并允许定时唤醒。断电、完全关机、注销、重启或结束程序会使任务失效。
